@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi CV - Portafolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+        h2 {
+            color: #bb86fc; /* Acento morado estilo desarrollador */
+            border-bottom: 1px solid #333;
+            padding-bottom: 5px;
+        }
+        .contact-info, .social-links {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        a {
+            color: #03dac6;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+        .skills-list li {
+            background-color: #333;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Leonardo Ventura Ozuna</h1>
+        <p>Desarrollador de Software</p>
+        
+        <!-- Teléfono inventado como pide la tarea -->
+        <ul class="contact-info">
+            <li>Correo: vzuna22@gmail.com</li>
+            <li>Numero telefonico: +52 961336954</li>
+        </ul>
+
+        <!-- Redes sociales obligatorias -->
+        <ul class="social-links">
+            <li><a href="https://linkedin.com/in/tu-perfil" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com/tu-usuario" target="_blank">GitHub</a></li>
+            <li><a href="https://instagram.com/tu-usuario" target="_blank">Instagram</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sobre mí</h2>
+            <p>Estudiante de tecnología apasionado por el desarrollo fronted, la gestión de bases de datos y la creación de soluciones eficientes. Busco oportunidades para aplicar mis conocimientos técnicos en un entorno profesional.</p>
+        </section>
+
+        <section>
+            <h2>Habilidades Técnicas</h2>
+            <ul class="skills-list">
+                <li>Java</li>
+                <li>Kotlin</li>
+                <li>JavaScript</li>
+                <li>HTML / CSS</li>
+                <li>SQL (PostgreSQL)</li>
+                <li>Docker</li>
+                <li>Git</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Proyectos Destacados</h2>
+            <ul>
+                <li><strong>Despliegue de Bases de Datos:</strong> Configuración de entornos locales y mapeo de contenedores usando Docker y bases de datos relacionales.</li>
+                <li><strong>Aplicaciones Java:</strong> Implementación de estructuras de datos complejas como árboles binarios para el procesamiento de información.</li>
+            </ul>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
